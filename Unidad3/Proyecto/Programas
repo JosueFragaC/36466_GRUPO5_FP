@@ -508,8 +508,6 @@ int crearCarpeta(void) {
         return 0;
     }
 
-    printf("\nCarpeta FLETES_CRUD creada o encontrada correctamente.\n");
-
     return 1;
 }
 
@@ -534,8 +532,6 @@ int crearArchivo(void) {
 
         return 0;
     }
-
-    printf("Archivo FLETES.txt creado o encontrado correctamente.\n");
 
     return 1;
 }
