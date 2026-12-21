@@ -9,9 +9,9 @@
 #include <sys/stat.h>
 #include <sys/types.h>
 #endif
-#define CARPETA "FLETES_CRUD"
-#define ARCHIVO "FLETES_CRUD/FLETES.txt"
-#define TEMPORAL "FLETES_CRUD/temporal.txt"
+#define CARPETA "FLETES"
+#define ARCHIVO "FLETES/FLETES.txt"
+#define TEMPORAL "FLETES/temporal.txt"
 
 typedef struct {
     char codigo[15], nombres[50], apellidos[50], placa[15], ruta[80];
