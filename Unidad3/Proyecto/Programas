@@ -15,8 +15,8 @@
 #endif
 
 // CARPETA Y ARCHIVO
-#define CARPETA "FLETES_CRUD"
-#define ARCHIVO "FLETES_CRUD/FLETES.txt"
+#define CARPETA "FLETES"
+#define ARCHIVO "FLETES/FLETES.txt"
 
 /* REQ008: Estructura de datos del usuario / conductor */
 typedef struct {
